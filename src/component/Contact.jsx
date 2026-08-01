@@ -12,8 +12,8 @@ const Contact = () => {
           </p>
 
           <h2 className="text-5xl font-bold">
-            Book Your
-            <span className="text-[#D4AF37]"> Appointment</span>
+            Book Your Appointment
+            <span className="text-[#D4AF37]"> Today</span>
           </h2>
 
           <p className="text-gray-400 mt-5 max-w-2xl mx-auto text-lg">
