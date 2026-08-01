@@ -13,7 +13,7 @@ const Home = () => {
           <h1 className="text-5xl md:text-6xl font-bold leading-tight">
             Elevate Your
             <span className="text-[#D4AF37]"> Beauty </span>
-            Experience at High Level Salon
+            Experience at
           </h1>
 
           <p className="mt-6 text-gray-400 text-lg max-w-lg">
